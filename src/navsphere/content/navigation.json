@@ -629,6 +629,15 @@
               "href": "https://aistudio.google.com/prompts/new_chat",
               "description": "Google AI Studio",
               "icon": "/assets/favicon_1764762488719.webp"
+            },
+            {
+              "id": "1796182171318",
+              "title": "Muse",
+              "href": "https://muse.ai",
+              "description": "Muse — Meta's personal AI agent",
+              "icon": "/assets/favicon_1796182171543.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         },
